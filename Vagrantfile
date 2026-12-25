@@ -1,5 +1,7 @@
 Vagrant.configure("2") do |config|
-  config.vm.box = "bento/ubuntu-24.04"
+  # config.vm.box = "bento/ubuntu-24.04"
+  config.vm.box     = "stepanowon/ubuntu-24.04"
+  config.vm.box_url = "https://stepanowon.github.io/vagrant-boxes/ubuntu-24.04.json"
 
   # CPU, Memory 설정
   config.vm.provider "virtualbox" do |vb|
