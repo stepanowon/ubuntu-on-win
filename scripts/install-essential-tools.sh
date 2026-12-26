@@ -9,8 +9,6 @@ apt update
 #apt upgrade -y
 DEBIAN_FRONTEND=noninteractive apt-get -y -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" upgrade
 
-apt install virtualbox-guest-additions-iso -y
-
 apt install -y curl wget jq net-tools
 apt install -y git-all maven
 apt install -y openjdk-21-jdk-headless
